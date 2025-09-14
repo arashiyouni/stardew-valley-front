@@ -69,7 +69,7 @@ const sendMessage = async () => {
 
     try {
         console.log("prompt", prompt)
-        const res = await fetch("https://stardew-valley-chatbot.vercel.app/open-ai/generate-conversation", {
+        const res = await fetch("http://localhost:3000/open-ai/generate-conversation", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",

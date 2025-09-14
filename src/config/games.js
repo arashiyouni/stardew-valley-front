@@ -1,0 +1,101 @@
+// Central game configuration used by the selector and chat UI
+
+export const GameIds = {
+  STARDEW_VALLEY: 'stardew_valley',
+  VALORANT: 'valorant',
+  OVERWATCH_2: 'overwatch_2',
+  HOLLOW_KNIGHT: 'hollow_knight',
+  RDR2: 'rdr2',
+}
+
+export const GAMES = [
+  {
+    id: GameIds.STARDEW_VALLEY,
+    label: 'Stardew Valley',
+    displayName: 'Krobus',
+    background: '/images/stardew_valley_sky.jpg',
+    profile: '/images/village/Krobus_Happy.png',
+    frame: '/images/ui/portrait-frame.jpg',
+    wood: '/images/ui/wood.png',
+    theme: {
+      pageBg: '#3b2d1f',
+      panelBg: '#f3c178',
+      border: '#a06229',
+      sideBorder: '#9e6524',
+      inputBg: '#fff5dd',
+      text: '#000000',
+      button: '#ecd9b0',
+    },
+    usesPortraitFrame: true,
+  },
+  {
+    id: GameIds.VALORANT,
+    label: 'Valorant',
+    displayName: 'Valorant Bot',
+    background: '/images/valorant/background/valorant-background.jpg',
+    profile: '/images/valorant/valorant-bot-profile.png',
+    theme: {
+      pageBg: '#0f1923',
+      panelBg: '#111823',
+      border: '#ff4655',
+      sideBorder: '#0f1923',
+      inputBg: '#0b1220',
+      text: '#e8e8e8',
+      button: '#ff4655',
+    },
+    usesPortraitFrame: false,
+  },
+  {
+    id: GameIds.OVERWATCH_2,
+    label: 'Overwatch 2',
+    displayName: 'Overwatch Bot',
+    background: '/images/overwatch/background/overwatch-2-background.webp',
+    profile: '/images/overwatch/bot-trainer-profile-image.webp',
+    theme: {
+      pageBg: '#0b0e11',
+      panelBg: '#1c232b',
+      border: '#f99e1a',
+      sideBorder: '#f99e1a',
+      inputBg: '#12171d',
+      text: '#f5f5f5',
+      button: '#f99e1a',
+    },
+    usesPortraitFrame: false,
+  },
+  {
+    id: GameIds.HOLLOW_KNIGHT,
+    label: 'Hollow Knight',
+    displayName: 'Hallownest',
+    background: '/images/hollow-knight/background/hollow-knight-background.png',
+    profile: '/images/hollow-knight/hollow-knight-profile.jpg',
+    theme: {
+      pageBg: '#0c1020',
+      panelBg: '#101830',
+      border: '#5aa9e6',
+      sideBorder: '#3f6aa1',
+      inputBg: '#0c1430',
+      text: '#e6f2ff',
+      button: '#5aa9e6',
+    },
+    usesPortraitFrame: false,
+  },
+  {
+    id: GameIds.RDR2,
+    label: 'Red Dead Redemption 2',
+    displayName: 'Jhon Marston',
+    background: '/images/red-dead-redemption/background/background.jpg',
+    profile: '/images/red-dead-redemption/jhon-marston-profile.jpg',
+    theme: {
+      pageBg: '#190a06',
+      panelBg: '#2b110c',
+      border: '#9c2b20',
+      sideBorder: '#9c2b20',
+      inputBg: '#1c0805',
+      text: '#f3e2c6',
+      button: '#9c2b20',
+    },
+    usesPortraitFrame: false,
+  },
+]
+
+export const getGameById = (id) => GAMES.find((g) => g.id === id)
